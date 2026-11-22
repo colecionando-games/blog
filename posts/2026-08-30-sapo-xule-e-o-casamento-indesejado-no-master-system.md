@@ -43,3 +43,8 @@ Fundada em 2019 no Rio Grande do Sul por Johnny Vila e Eduardo Martins, após a 
 Agora, em parceria com as desenvolvedoras Retro Juice Games e Blue Gorilla, a Squash Studios atua na conversão do título para o clássico console Sega Master System.
 
 ![Capa prévia do jogo](/assets/img/posts/sapo-xule-casamento-indesejado-ms/promo-sapo-xule-ms.jpg "Imagem: Divulgação")
+
+
+### Atualização (outubro de 2026): Anúncio da publicadora
+
+Em um post nas [redes sociais](https://www.instagram.com/p/DeAO-8NNwkG/), a **Squash Studios** anunciou a parceria com a publicadora **BUG - Big Uncle Games**. Com isso, o game chegará em breve não apenas ao Master System, mas também ao Mega Drive e ao Dreamcast, em versões especiais com itens físicos exclusivos. 
