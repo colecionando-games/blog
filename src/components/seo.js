@@ -54,6 +54,7 @@ function Seo({ description, lang, meta, title, image, author, type, pathname, ch
     <>
       <html lang={lang} />
       <title>{pageTitle}</title>
+      {canonicaUrl && <link rel="canonical" href={canonicaUrl} />}
 
       {allMeta.map((item, index) => {
         if (item.name) {
